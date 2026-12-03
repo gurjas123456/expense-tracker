@@ -1,0 +1,1374 @@
+2:29:53 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+2:34:49 pm [vite] (client) [console.error] Cannot initialize Smart CAPTCHA widget because the `clerk-captcha` DOM element was not found; falling back to Invisible CAPTCHA widget. If you are using a custom flow, visit https://clerk.com/docs/guides/development/custom-flows/bot-sign-up-protection for instructions
+2:35:03 pm [vite] (client) [console.warn] [Cloudflare Turnstile] Ignored message from unexpected source for event: requestExtraParams.
+2:43:12 pm [vite] (client) [console.error] Error fetching budget: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadBudget (http://localhost:5173/src/components/BudgetProgressCard.jsx:28:17)
+2:43:12 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadExpenses (http://localhost:5173/src/components/BudgetProgressCard.jsx:40:17)
+2:43:12 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+2:43:12 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:43:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:43:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:43:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:17 pm [vite] (client) [console.error] Error fetching expense categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/PieChartCard.jsx:28:17)
+2:44:18 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+2:44:18 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+2:44:18 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+2:44:20 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+2:44:20 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:20 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+2:44:25 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:36 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:41 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:52 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:44:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:03 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:19 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:45:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:46:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:46:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:46:14 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:46:19 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:14 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+2:54:17 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at readJson (http://localhost:5173/src/utils/api.js:88:25)
+    at fetchExpenses (http://localhost:5173/src/utils/api.js:123:9)
+    at http://localhost:5173/src/components/ExpenseTable.jsx:27:23
+    at http://localhost:5173/src/components/ExpenseTable.jsx:49:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:12904:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:851:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:6617:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:6652:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:7618:22)
+2:54:17 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at readJson (http://localhost:5173/src/utils/api.js:88:25)
+    at fetchExpenses (http://localhost:5173/src/utils/api.js:123:9)
+    at http://localhost:5173/src/components/ExpenseTable.jsx:41:23
+    at http://localhost:5173/src/components/ExpenseTable.jsx:50:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:12904:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:851:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:6617:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:6652:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:7618:22)
+2:54:17 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at readJson (http://localhost:5173/src/utils/api.js:88:25)
+    at fetchAnalytics (http://localhost:5173/src/utils/api.js:129:9)
+    at fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:25)
+    at http://localhost:5173/src/components/LineChartCard.jsx:30:3
+    at Object.react_stack_bottom_frame (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:12904:13)
+    at runWithFiberInDEV (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:851:66)
+    at commitHookEffectListMount (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:6617:153)
+    at commitHookPassiveMountEffects (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:6652:55)
+    at commitPassiveMountOnFiber (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=ae26a6b6:7618:22)
+2:54:17 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+2:54:17 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+2:54:17 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+2:54:20 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:20 pm [vite] (client) [console.error] Error fetching expense categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/PieChartCard.jsx:28:17)
+2:54:20 pm [vite] (client) [console.error] Error fetching budget: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadBudget (http://localhost:5173/src/components/BudgetProgressCard.jsx:28:17)
+2:54:20 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadExpenses (http://localhost:5173/src/components/BudgetProgressCard.jsx:40:17)
+2:54:25 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:36 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:41 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:52 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:54:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:04 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:10 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:15 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:23 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:52 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:55:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:56:54 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+2:56:54 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+2:56:55 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+2:56:55 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+2:56:55 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+2:56:55 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+2:56:57 pm [vite] (client) [console.error] Error fetching expense categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/PieChartCard.jsx:28:17)
+2:56:57 pm [vite] (client) [console.error] Error fetching budget: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadBudget (http://localhost:5173/src/components/BudgetProgressCard.jsx:28:17)
+2:56:57 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadExpenses (http://localhost:5173/src/components/BudgetProgressCard.jsx:40:17)
+2:56:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:25 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:41 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:57:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:58:58 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:03 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:14 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:19 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+2:59:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:23 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:00:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:23 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:39 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:01:55 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:03 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:19 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:02:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:31 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:36 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:41 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:47 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:52 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:11:58 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+3:12:00 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+3:12:00 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+3:12:00 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+3:12:00 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+3:12:00 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+3:12:00 pm [vite] (client) [console.error] Error fetching expense categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/PieChartCard.jsx:28:17)
+3:12:02 pm [vite] (client) [console.error] Error fetching budget: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadBudget (http://localhost:5173/src/components/BudgetProgressCard.jsx:28:17)
+3:12:02 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadExpenses (http://localhost:5173/src/components/BudgetProgressCard.jsx:40:17)
+3:12:03 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:14 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:19 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:24 pm [vite] (client) [console.error] Error loading predictions: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadPredictions (http://localhost:5173/src/components/Bhavishyvani.jsx:51:17)
+3:12:24 pm [vite] (client) [console.error] Error loading predictions: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadPredictions (http://localhost:5173/src/components/Bhavishyvani.jsx:51:17)
+3:12:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:28 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/Reports.jsx:42:17)
+3:12:28 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/Reports.jsx:42:17)
+3:12:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:37 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+3:12:37 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+3:12:37 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+3:12:37 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:27:17
+3:12:37 pm [vite] (client) [console.error] Error fetching categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async http://localhost:5173/src/components/ExpenseTable.jsx:41:17
+3:12:37 pm [vite] (client) [console.error] Error fetching analytics: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchAnalytics (http://localhost:5173/src/components/LineChartCard.jsx:20:19)
+3:12:39 pm [vite] (client) [console.error] Error fetching expense categories: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async fetchExpenses (http://localhost:5173/src/components/PieChartCard.jsx:28:17)
+3:12:39 pm [vite] (client) [console.error] Error fetching budget: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadBudget (http://localhost:5173/src/components/BudgetProgressCard.jsx:28:17)
+3:12:39 pm [vite] (client) [console.error] Error fetching expenses: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async loadExpenses (http://localhost:5173/src/components/BudgetProgressCard.jsx:40:17)
+3:12:39 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:12:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:23 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:31 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:13:56 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:01 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:06 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:12 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:25 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:41 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:14:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:15:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:16:56 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:01 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:12 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:17 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:23 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:17:56 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:01 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:12 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:19 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:25 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:30 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:35 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:41 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:46 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:51 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:18:57 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:02 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:08 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:13 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:18 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:24 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:29 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:34 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:40 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:45 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:19:56 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:01 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:07 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:12 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:17 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:23 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:28 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:33 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:39 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:44 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:50 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:20:55 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:21:01 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:21:06 pm [vite] (client) [console.error] Backend status check failed: TypeError: Failed to fetch
+    at apiFetch (http://localhost:5173/src/utils/api.js:57:25)
+    at async readJson (http://localhost:5173/src/utils/api.js:88:19)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+3:24:15 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+4:41:54 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+5:49:36 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+6:27:34 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+6:57:28 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+10:31:02 pm [vite] (client) [console.warn] Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+10:33:56 pm [vite] (client) [console.error] Backend status check failed: Error: The backend is restarting. Please wait a moment.
+    at readJson (http://localhost:5173/src/utils/api.js:91:9)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+10:34:05 pm [vite] (client) [console.error] Backend status check failed: Error: The backend is restarting. Please wait a moment.
+    at readJson (http://localhost:5173/src/utils/api.js:91:9)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5
+10:34:13 pm [vite] (client) [console.error] Backend status check failed: Error: The backend is restarting. Please wait a moment.
+    at readJson (http://localhost:5173/src/utils/api.js:91:9)
+    at async checkBackendStatus (http://localhost:5173/src/components/StatusIndicator.jsx:17:19)
+    at async http://localhost:5173/src/components/StatusIndicator.jsx:48:5

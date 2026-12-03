@@ -1,0 +1,239 @@
+import React, { useState, useEffect } from "react";
+import { motion as Motion } from "framer-motion";
+import { Settings, Target, TrendingUp, AlertTriangle } from "lucide-react";
+import BorderGlow from "./BorderGlow";
+import { darkModeGlowProps } from "./borderGlowTheme";
+import { useTheme } from "./ThemeContext";
+import { fetchBudget, fetchExpenses as fetchExpensesRequest, updateBudget } from "../utils/api";
+
+const toInr = (expense) => {
+  const currency = String(expense?.currency || "INR").toUpperCase();
+  const amount = Number(expense?.amount || 0);
+  return currency === "USD" ? amount * 80 : amount;
+};
+
+export default function BudgetProgressCard() {
+  const { theme } = useTheme();
+  const initialBudget = 10000;
+
+  const [budget, setBudget] = useState(initialBudget);
+  const [spent, setSpent] = useState(0);
+  const [expenses, setExpenses] = useState([]);
+  const [showBudgetSetter, setShowBudgetSetter] = useState(false);
+  const [newBudget, setNewBudget] = useState(initialBudget.toString());
+  const [isSavingBudget, setIsSavingBudget] = useState(false);
+
+  async function loadBudget() {
+    try {
+      const data = await fetchBudget();
+      const nextBudget = Number(data.monthly_budget || initialBudget);
+      if (Number.isFinite(nextBudget) && nextBudget > 0) {
+        setBudget(nextBudget);
+        setNewBudget(nextBudget.toString());
+      }
+    } catch (error) {
+      console.error("Error fetching budget:", error);
+    }
+  }
+
+  async function loadExpenses() {
+    try {
+      const data = await fetchExpensesRequest();
+      const currentMonth = new Date().toISOString().slice(0, 7);
+
+      const monthlyExpenses = (data.expenses || []).filter((expense) =>
+        expense.date.startsWith(currentMonth)
+      );
+
+      const totalSpent = monthlyExpenses.reduce((sum, expense) => sum + toInr(expense), 0);
+      setSpent(totalSpent);
+      setExpenses(monthlyExpenses);
+    } catch (error) {
+      console.error("Error fetching expenses:", error);
+    }
+  }
+
+  useEffect(() => {
+    const timerId = window.setTimeout(() => {
+      loadBudget();
+      loadExpenses();
+    }, 0);
+
+    const handleExpenseAdded = () => {
+      loadExpenses();
+    };
+
+    const handleExpenseDeleted = () => {
+      loadExpenses();
+    };
+
+    const handleBudgetUpdated = () => {
+      loadBudget();
+    };
+
+    const handleBackendRecovered = () => {
+      loadBudget();
+      loadExpenses();
+    };
+
+    window.addEventListener("expenseAdded", handleExpenseAdded);
+    window.addEventListener("expenseDeleted", handleExpenseDeleted);
+    window.addEventListener("budgetUpdated", handleBudgetUpdated);
+    window.addEventListener("backendRecovered", handleBackendRecovered);
+    return () => {
+      window.clearTimeout(timerId);
+      window.removeEventListener("expenseAdded", handleExpenseAdded);
+      window.removeEventListener("expenseDeleted", handleExpenseDeleted);
+      window.removeEventListener("budgetUpdated", handleBudgetUpdated);
+      window.removeEventListener("backendRecovered", handleBackendRecovered);
+    };
+  }, []);
+
+  const percent = budget > 0 ? Math.min((spent / budget) * 100, 100) : 0;
+  const remaining = budget - spent;
+  const isOverBudget = spent > budget;
+
+  const handleBudgetUpdate = async () => {
+    const budgetValue = Number(newBudget);
+    if (budgetValue > 0) {
+      try {
+        setIsSavingBudget(true);
+        const response = await updateBudget(budgetValue);
+        const savedBudget = Number(response.monthly_budget || budgetValue);
+        setBudget(savedBudget);
+        setNewBudget(savedBudget.toString());
+        setShowBudgetSetter(false);
+        window.dispatchEvent(new CustomEvent("budgetUpdated", { detail: { monthlyBudget: savedBudget } }));
+      } catch (error) {
+        console.error("Error saving budget:", error);
+      } finally {
+        setIsSavingBudget(false);
+      }
+    }
+  };
+
+  const getProgressColor = () => {
+    if (isOverBudget) return "bg-red-500";
+    if (percent > 80) return "bg-yellow-500";
+    if (percent > 60) return "bg-orange-500";
+    return "bg-green-500";
+  };
+
+  const getStatusIcon = () => {
+    if (isOverBudget) return <AlertTriangle size={16} className="text-red-500" />;
+    if (percent > 80) return <TrendingUp size={16} className="text-yellow-500" />;
+    return <Target size={16} className="text-green-500" />;
+  };
+
+  const cardContent = (
+    <Motion.div
+      className="bg-white rounded-xl shadow p-6 flex flex-col gap-4"
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+    >
+      <div className="flex justify-between items-center">
+        <div className="flex items-center gap-2">
+          {getStatusIcon()}
+          <h2 className="font-semibold">Monthly Budget Utilization</h2>
+        </div>
+        <button
+          onClick={() => {
+            setNewBudget(budget.toString());
+            setShowBudgetSetter(!showBudgetSetter);
+          }}
+          className="p-2 hover:bg-gray-100 rounded-full transition"
+          title="Set Monthly Budget"
+        >
+          <Settings size={16} className="text-gray-600" />
+        </button>
+      </div>
+
+      {showBudgetSetter && (
+        <div className="bg-gray-50 rounded-lg p-4 space-y-3">
+          <label className="block text-sm font-medium text-gray-700">Set Monthly Budget (Rs.)</label>
+          <div className="flex gap-2">
+            <input
+              type="number"
+              value={newBudget}
+              onChange={(e) => setNewBudget(e.target.value)}
+              className="flex-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              placeholder="Enter budget amount"
+              min="1"
+            />
+            <button
+              onClick={handleBudgetUpdate}
+              disabled={isSavingBudget}
+              className="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition"
+            >
+              {isSavingBudget ? "Saving..." : "Set"}
+            </button>
+          </div>
+        </div>
+      )}
+
+      <div className="space-y-2">
+        <div className="w-full bg-gray-200 rounded-full h-6 overflow-hidden">
+          <div
+            className={`h-6 rounded-full transition-all duration-500 ${getProgressColor()}`}
+            style={{ width: `${Math.min(percent, 100)}%` }}
+          ></div>
+        </div>
+
+        <div className="flex justify-between text-sm">
+          <span className={`font-medium ${isOverBudget ? "text-red-600" : "text-gray-700"}`}>
+            Rs.{spent.toFixed(2)} spent
+          </span>
+          <span className="text-gray-600">Rs.{budget.toFixed(2)} budget</span>
+          <span className={`font-medium ${isOverBudget ? "text-red-600" : "text-green-600"}`}>
+            {percent.toFixed(1)}%
+          </span>
+        </div>
+      </div>
+
+      <div className="grid grid-cols-2 gap-4 pt-2 border-t border-gray-100">
+        <div className="text-center">
+          <p className="text-sm text-gray-600">Remaining</p>
+          <p className={`font-semibold ${remaining >= 0 ? "text-green-600" : "text-red-600"}`}>
+            Rs.{remaining.toFixed(2)}
+          </p>
+        </div>
+        <div className="text-center">
+          <p className="text-sm text-gray-600">Transactions</p>
+          <p className="font-semibold text-blue-600">{expenses.length}</p>
+        </div>
+      </div>
+
+      {isOverBudget && (
+        <div className="bg-red-50 border border-red-200 rounded-lg p-3">
+          <div className="flex items-center gap-2">
+            <AlertTriangle size={16} className="text-red-500" />
+            <span className="text-sm font-medium text-red-800">Over Budget!</span>
+          </div>
+          <p className="text-xs text-red-600 mt-1">
+            You've exceeded your monthly budget by Rs.{Math.abs(remaining).toFixed(2)}
+          </p>
+        </div>
+      )}
+
+      {!isOverBudget && percent > 80 && (
+        <div className="bg-yellow-50 border border-yellow-200 rounded-lg p-3">
+          <div className="flex items-center gap-2">
+            <TrendingUp size={16} className="text-yellow-600" />
+            <span className="text-sm font-medium text-yellow-800">Approaching Budget Limit</span>
+          </div>
+          <p className="text-xs text-yellow-600 mt-1">
+            You've used {percent.toFixed(1)}% of your monthly budget
+          </p>
+        </div>
+      )}
+    </Motion.div>
+  );
+
+  return theme === "dark" ? (
+    <BorderGlow {...darkModeGlowProps}>
+      {cardContent}
+    </BorderGlow>
+  ) : (
+    cardContent
+  );
+}
