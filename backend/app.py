@@ -15,6 +15,7 @@ from pathlib import Path
 import fitz
 import pdfplumber
 import PyPDF2
+import jwt
 import requests
 from dateutil import parser as date_parser
 from dotenv import load_dotenv
@@ -149,12 +150,18 @@ load_dotenv(Path(__file__).with_name(".env"))
 
 app = Flask(__name__)
 app.config["SECRET_KEY"] = os.environ.get("SMARTSPEND_SECRET_KEY", "smartspend-dev-secret")
+configured_frontend_origins = [
+    origin.strip().rstrip("/")
+    for origin in os.environ.get("FRONTEND_ORIGIN", "").split(",")
+    if origin.strip()
+]
 CORS(
     app,
     supports_credentials=True,
     origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        *configured_frontend_origins,
     ],
 )
 
@@ -167,6 +174,8 @@ AI_PROVIDER = os.environ.get("AI_PROVIDER", "").strip().lower()
 AI_BASE_URL = os.environ.get("AI_BASE_URL", "").strip()
 GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.1-8b-instant").strip() or "llama-3.1-8b-instant"
 XAI_MODEL = os.environ.get("XAI_MODEL", "grok-4.20-reasoning").strip() or "grok-4.20-reasoning"
+CLERK_JWT_KEY = os.environ.get("CLERK_JWT_KEY", "").strip()
+CLERK_ISSUER = os.environ.get("CLERK_ISSUER", "").strip().rstrip("/")
 
 
 def normalize_currency(value) -> str:
@@ -620,6 +629,38 @@ def get_request_user():
     if not user_id:
         return None, jsonify({"error": "User context is required for this request."}), 401
 
+    authorization = str(request.headers.get("Authorization", "")).strip()
+    token = authorization[7:].strip() if authorization.lower().startswith("bearer ") else ""
+    if CLERK_JWT_KEY and CLERK_ISSUER:
+        if not token:
+            return None, jsonify({"error": "A valid sign-in token is required."}), 401
+        try:
+            claims = jwt.decode(
+                token,
+                CLERK_JWT_KEY,
+                algorithms=["RS256"],
+                issuer=CLERK_ISSUER,
+                options={"verify_aud": False},
+                leeway=5,
+            )
+        except jwt.PyJWTError:
+            return None, jsonify({"error": "The sign-in token is invalid or expired."}), 401
+
+        verified_user_id = str(claims.get("sub") or "").strip()
+        if not verified_user_id or verified_user_id != user_id:
+            return None, jsonify({"error": "The sign-in token does not match this user."}), 401
+        authorized_party = str(claims.get("azp") or "").strip().rstrip("/")
+        trusted_parties = {
+            "http://localhost:5173",
+            "http://127.0.0.1:5173",
+            *configured_frontend_origins,
+        }
+        if authorized_party and authorized_party not in trusted_parties:
+            return None, jsonify({"error": "The sign-in token came from an untrusted application."}), 401
+        user_id = verified_user_id
+    elif os.environ.get("RENDER", "").strip().lower() == "true":
+        return None, jsonify({"error": "Clerk token verification is not configured."}), 503
+
     return {
         "id": user_id,
         "email": user_email,
@@ -651,6 +692,14 @@ class ReceiptProcessor:
     def _ensure_ocr_service(self) -> bool:
         if self.ocr_service is not None:
             return True
+
+        if os.environ.get("OCR_ENABLED", "true").strip().lower() in {"0", "false", "no", "off"}:
+            self.service_error = (
+                "Receipt image OCR is disabled on this Render free-tier deployment. "
+                "You can still enter expenses manually or upload a text-based PDF."
+            )
+            self._ocr_init_attempted = True
+            return False
 
         with self._ocr_init_lock:
             if self.ocr_service is not None:
@@ -2169,4 +2218,9 @@ if __name__ == "__main__":
     if receipt_processor.service_error:
         print(f"OCR initialization error: {receipt_processor.service_error}")
     debug_enabled = os.environ.get("SMARTSPEND_DEBUG", "").strip().lower() in {"1", "true", "yes"}
-    app.run(debug=debug_enabled, host="0.0.0.0", port=5000, use_reloader=debug_enabled)
+    app.run(
+        debug=debug_enabled,
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", "5000")),
+        use_reloader=debug_enabled,
+    )
